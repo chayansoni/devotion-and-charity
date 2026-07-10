@@ -1,0 +1,6 @@
+{
+  "name": "Shree Bijasan Mata Mandir Indore",
+  "description": "A beautiful spiritual guide and interactive portal for Shree Bijasan Mata Mandir Indore, featuring virtual darshan, history, reviews, and visitor guidelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
